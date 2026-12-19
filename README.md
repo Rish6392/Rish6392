@@ -1,3 +1,4 @@
+
 <!-- ========================= HERO ========================= -->
 
 <h1 align="center">Hi 👋, I'm Rishabh Kumar</h1>
@@ -5,7 +6,7 @@
 <h3 align="center">
   Full Stack Developer • React • Next.js • Node.js • C++
 </h3>
-a
+
 <p align="center">
   Building scalable web applications, REST APIs & AI-powered products.
 </p>
@@ -14,9 +15,15 @@ a
   <a href="https://www.linkedin.com/in/rishabh-kumar-b98b55251/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  
-</a>
-  
+  <a href="https://github.com/Rish6392" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/rish_6392/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+  <a href="https://codeforces.com/profile/k_steve" target="_blank">
+    <img src="https://img.shields.io/badge/Codeforces-Profile-blue?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
   <a href="https://www.codechef.com/users/rish2004" target="_blank">
     <img src="https://img.shields.io/badge/CodeChef-3★-brown?style=for-the-badge&logo=codechef&logoColor=white" />
   </a>
@@ -279,36 +286,58 @@ a
 
 ---
 
----
-
 <!-- ========================= CODING PROFILES ========================= -->
 
 <h2 align="center">🧠 Coding Profiles</h2>
 
 <p align="center">
 
+<a href="https://leetcode.com/u/rish_6392/" target="_blank">
+  <img
+    src="https://img.shields.io/badge/LeetCode-rish__6392-orange?style=for-the-badge&logo=leetcode&logoColor=white"
+    alt="LeetCode"
+  />
+</a>
+
+<a href="https://codeforces.com/profile/k_steve" target="_blank">
+  <img
+    src="https://img.shields.io/badge/Codeforces-k__steve-blue?style=for-the-badge&logo=codeforces&logoColor=white"
+    alt="Codeforces"
+  />
+</a>
 
 <a href="https://www.codechef.com/users/rish2004" target="_blank">
   <img
     src="https://img.shields.io/badge/CodeChef-rish2004-brown?style=for-the-badge&logo=codechef&logoColor=white"
+    alt="CodeChef"
   />
 </a>
 
 <a href="https://www.geeksforgeeks.org/user/rishabhgdviz/" target="_blank">
   <img
     src="https://img.shields.io/badge/GeeksforGeeks-rishabhgdviz-darkgreen?style=for-the-badge&logo=geeksforgeeks&logoColor=white"
+    alt="GeeksforGeeks"
   />
 </a>
 
 <a href="https://www.holopin.io/@rish6392#badges" target="_blank">
   <img
     src="https://img.shields.io/badge/Holopin-Hacktoberfest%20Badges-purple?style=for-the-badge"
+    alt="Holopin"
+  />
+</a>
+
+<a href="https://github.com/Rish6392" target="_blank">
+  <img
+    src="https://img.shields.io/badge/GitHub-Rish6392-black?style=for-the-badge&logo=github&logoColor=white"
+    alt="GitHub"
   />
 </a>
 
 </p>
 
 ---
+
 <!-- ========================= EDUCATION ========================= -->
 
 <h2 align="center">🎓 Education</h2>
