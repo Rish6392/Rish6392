@@ -297,12 +297,7 @@
   />
 </a>
 
-<a href="https://codeforces.com/profile/k_steve" target="_blank">
-  <img
-    src="https://img.shields.io/badge/Codeforces-k__steve-blue?style=for-the-badge&logo=codeforces&logoColor=white"
-    alt="Codeforces"
-  />
-</a>
+
 
 <a href="https://www.codechef.com/users/rish2004" target="_blank">
   <img
