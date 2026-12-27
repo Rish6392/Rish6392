@@ -21,9 +21,7 @@
   <a href="https://leetcode.com/u/rish_6392/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
-  <a href="https://codeforces.com/profile/k_steve" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-Profile-blue?style=for-the-badge&logo=codeforces&logoColor=white" />
-  </a>
+ 
   <a href="https://www.codechef.com/users/rish2004" target="_blank">
     <img src="https://img.shields.io/badge/CodeChef-3★-brown?style=for-the-badge&logo=codechef&logoColor=white" />
   </a>
